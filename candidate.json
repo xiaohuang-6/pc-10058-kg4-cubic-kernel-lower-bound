@@ -1,0 +1,54 @@
+{
+  "problem": "PC-10058",
+  "title": "Improved rigorous lower bound K_G(4) >= (9563625/62681888) * pi^2 > 1.505844804648",
+  "claim_type": "partial_result_improved_bound",
+  "exact_result": "K_G(4) >= (9563625/62681888) * pi^2 > 1.505844804648 (strictly improving 9624375*pi^2/63093368 < 1.505527076281 by > +0.0003177283)",
+  "parameters": {
+    "kernel": "k_c(t) = t - c t^3 on S^3",
+    "tau": "37/1000",
+    "c": "35000/26001",
+    "delta": "317/250000"
+  },
+  "finite_matrix_corollary": {
+    "rank_upper_bound": 20,
+    "N_124999999_ratio_gt": "1.5058327579",
+    "N_999999999_ratio_gt": "1.5058417929"
+  },
+  "prior_record": {
+    "source": "hexagon:2612.01243v2",
+    "bound": "9624375*pi^2/63093368 < 1.505527076281",
+    "upper_bound_unchanged": "1.5189856861370"
+  },
+  "new_ingredients": [
+    "Weighted great-circle spectral inequality (17/18)||P_1 phi||_2^2 + ||P_3 phi||_2^2 <= 17/(2 pi^2) on S^3 (derived via the (9/8)-weighted dual of the sharp S^1 inequality and exact 50/50 leakage of H_3(S^3) under Haar-random great circles)",
+    "Unconditional half-meridian surplus bound o^2 + 7e^2 + (201/100)l^2 <= 2l (upgrading unconditional coarse K from 3/2 to 201/100, and extending A=0, K=7/3 to x <= 14/100)",
+    "Pointwise quadratic Z-majorant with j-pinning of theta certified by 22110 exact rational 1D cubic Bernstein discriminant checks (Cases 1, 2a, 2b with adaptive subdivision up to 64 subintervals) across 60 intervals and 67 active chi^2-cells"
+  ],
+  "files": [
+    "README.md",
+    "proof.md",
+    "verify.py",
+    "certificate.json",
+    "check_output.txt",
+    "log.md",
+    "candidate.json"
+  ],
+  "verification": {
+    "command": "python3 -B verify.py",
+    "exit_code": 0,
+    "dependencies": "Python 3 standard library only",
+    "runtime_s": 16.02,
+    "n_discriminant_checks": 22110,
+    "tamper_checks_passed": true,
+    "adversarial_interior_test_passed": true
+  },
+  "sources_opened": [
+    "https://hexagonmath.org/2612.01243v2",
+    "https://hexagonmath.org/src/2612.01243v2",
+    "https://hexagonmath.org/abs/2612.03114",
+    "https://hexagonmath.org/abs/2612.01714",
+    "https://arxiv.org/abs/2609.35399",
+    "https://arxiv.org/abs/2611.22893",
+    "https://lemmata.iol.berlin/grothendieck-lower-bounds/"
+  ]
+}
