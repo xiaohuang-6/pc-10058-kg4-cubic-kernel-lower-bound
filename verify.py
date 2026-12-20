@@ -15,7 +15,6 @@ from itertools import combinations_with_replacement, product
 import json
 from math import comb, isqrt, prod
 from pathlib import Path
-import sys
 import time
 
 getcontext().prec = 80
@@ -948,7 +947,6 @@ def verify_certificate(cert, run_identities=True):
 
 
 def main():
-    t_start = time.perf_counter()
     cert_path = Path(__file__).resolve().parent / "certificate.json"
     cert = json.loads(cert_path.read_text())
     summary = verify_certificate(cert)
@@ -982,7 +980,6 @@ def main():
     print(f"Finite rank<=20:   N={125_000_000 - 1} => Q_4/Q_1 > {summary['finite_N_125e6m1_rank20_floor_10dp']}; "
           f"N={1_000_000_000 - 1} => Q_4/Q_1 > {summary['finite_N_1e9m1_rank20_floor_10dp']}")
     print(json.dumps(summary, sort_keys=True))
-    print(f"Elapsed: {time.perf_counter() - t_start:.2f}s", file=sys.stderr)
 
 
 if __name__ == "__main__":

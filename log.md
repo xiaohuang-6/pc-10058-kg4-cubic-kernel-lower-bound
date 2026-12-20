@@ -38,4 +38,4 @@
   - Certified strict gain `> +0.0003177283`.
   - Finite rank-$\le 20$ corollary: $N = 124{,}999{,}999 \implies Q_4/Q_1 > 1.5058327579$; $N = 999{,}999{,}999 \implies Q_4/Q_1 > 1.5058417929$.
   - Both tamper checks (`tamper_delta_rejected`, `tamper_c0_rejected`) and the adversarial interior-point test passed.
-  - Packaging note: moved `elapsed_s` timing from the stdout JSON line to `stderr` in `verify.py` so `sh verify.sh` stdout is deterministic byte-for-byte on clean replay (no mathematical or certificate checks changed).
+  - Packaging note: removed `elapsed_s` timing output from `verify.py` so `sh verify.sh` stdout is deterministic byte-for-byte on clean replay (no mathematical or certificate checks changed).
