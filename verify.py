@@ -962,7 +962,7 @@ def main():
     assert rejected_delta, "Tampered delta was not rejected!"
 
     bad2 = json.loads(cert_path.read_text())
-    tight = max(bad2["intervals"], key=lambda r: r["k"])
+    tight = max(bad2["intervals"], key=lambda r: r["k"])  # first max-k row (index 19), cell 19
     tight["cells"][min(19, len(tight["cells"]) - 1)][1] -= 10**6
     rejected_c0 = False
     try:
